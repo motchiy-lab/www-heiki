@@ -39,13 +39,14 @@ header {
 }
 
 .add-form {
-    width:400px;
+    width:350px;
     padding: 8px;
     border-radius: 6px;
     border: 1px solid #ddd;
 }
 
 .add-btn {
+    width: 65px;
     padding: 8px 12px;
     border-radius: 6px;
     border: 0;
