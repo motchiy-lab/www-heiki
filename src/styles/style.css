@@ -521,14 +521,18 @@ footer {
     }
 
     .add {
-        width: 100%;
+        width: 60%;
         box-sizing: border-box;
         flex-wrap: wrap;
         justify-content: center;
     }
 
     .add-form {
-        width: 100%;
+        width: 180px;
+    }
+
+    .add-btn {
+        width: 65px;
     }
 
     .grid,
