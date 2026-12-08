@@ -528,7 +528,7 @@ footer {
     }
 
     .add-form {
-        width: 180px;
+        flex: 1;
     }
 
     .add-btn {
