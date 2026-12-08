@@ -521,7 +521,7 @@ footer {
     }
 
     .add {
-        width: 60%;
+        width: 100%;
         box-sizing: border-box;
         flex-wrap: wrap;
         justify-content: center;
