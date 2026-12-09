@@ -55,6 +55,10 @@ header {
     gap: 10px;
 }
 
+.logo .header-link {
+  text-decoration: none;
+}
+
 .logo img {
     height: 36px;
 }
@@ -96,7 +100,6 @@ header {
     display: inline-block;
     color: #fff;
     text-decoration: underline;
-    align-items: center;
 }
 
 .header-link:hover {
